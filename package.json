@@ -15,6 +15,18 @@
     "ejs": "^3.1.10",
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.19.2"
-  }
+    "mongoose": "^8.19.2",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sima448/second_project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sima448/second_project/issues"
+  },
+  "homepage": "https://github.com/sima448/second_project#readme"
 }
